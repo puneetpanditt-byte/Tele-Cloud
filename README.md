@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=26&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=TeleCloud+%E2%80%94+Google+Drive+Cloud+Storage;Open+Source+Cloudinary+Alternative;On-the-Fly+Image+CDN+%26+Auto+Backups" alt="TeleCloud Banner" />
+</div>
+
 # TeleCloud — Open Source Google Drive Cloud Storage & Media CDN
 
 [![Live Demo](https://img.shields.io/badge/Live-telecloud.netbus.online-blue?style=for-the-badge)](https://telecloud.netbus.online)
@@ -108,4 +112,4 @@ const { file } = await res.json();
 
 ## Author
 
-Made with ❤️ by **Puneet Kumar** • MIT License
+Made with ❤️ by **Puneet Kumar**
