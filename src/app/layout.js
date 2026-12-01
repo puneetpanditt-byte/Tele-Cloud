@@ -50,6 +50,13 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: "9Ztxf6MXoVwdkRWhsvhuwm0VeJ2-hY9ACvHswN-ZUcE",
+  },
+  icons: {
+    icon: "/logo.png",
+    apple: "/logo.png",
+  },
 };
 
 export default function RootLayout({ children }) {
