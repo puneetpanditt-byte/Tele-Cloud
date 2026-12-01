@@ -14,9 +14,42 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: "TeleCloud — Open Source Google Drive Cloud Storage",
+  metadataBase: new URL("https://telecloud.netbus.online"),
+  title: {
+    default: "TeleCloud — Free & Open Source Google Drive Cloud Storage & CDN",
+    template: "%s | TeleCloud",
+  },
   description:
-    "Free and open source cloud storage powered by Google Drive. Upload, manage, and share photos, videos, images, and PDFs seamlessly.",
+    "TeleCloud is a free and open source cloud storage, media CDN, and Cloudinary alternative powered by Google Drive. Upload, transform, and share photos, videos, and PDFs.",
+  keywords: [
+    "TeleCloud",
+    "Google Drive Cloud Storage",
+    "Open Source Cloudinary Alternative",
+    "Free Media CDN",
+    "Google Drive API File Manager",
+    "Image Transformation CDN",
+  ],
+  alternates: {
+    canonical: "https://telecloud.netbus.online",
+  },
+  openGraph: {
+    title: "TeleCloud — Open Source Google Drive Cloud Storage & Media CDN",
+    description:
+      "Seamless, secure, and scalable file management & image CDN powered by Google Drive.",
+    url: "https://telecloud.netbus.online",
+    siteName: "TeleCloud",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "TeleCloud — Open Source Google Drive Cloud Storage",
+    description:
+      "Upload, transform, and share photos, videos, and PDFs powered by Google Drive.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({ children }) {

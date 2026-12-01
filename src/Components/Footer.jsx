@@ -25,7 +25,8 @@ const Footer = () => {
             </p>
             <div className="flex items-center gap-3 pt-1">
               <a
-                href="#github"
+                href="https://github.com/puneetpanditt-byte/Tele-Cloud"
+                target="_blank"
                 aria-label="GitHub"
                 className="w-9 h-9 rounded-lg bg-slate-50 border border-slate-200 flex items-center justify-center text-slate-500 hover:text-slate-900 hover:border-slate-300 transition-colors"
               >

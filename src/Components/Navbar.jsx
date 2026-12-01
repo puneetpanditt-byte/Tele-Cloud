@@ -26,7 +26,8 @@ const Navbar = () => {
               <span>How It Works</span>
             </Link>
             <a
-              href="#blog"
+              href="https://github.com/puneetpanditt-byte/Tele-Cloud"
+              target="_blank"
               className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-black-600 transition-colors hover:text-green-600"
             >
               <GitBranch className="w-3.5 h-3.5" />

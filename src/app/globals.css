@@ -187,3 +187,17 @@
     animation: none;
   }
 }
+
+/* Improve muted/gray text contrast across all dashboard pages in dark mode */
+.dark .text-slate-400 {
+  color: #cbd5e1;
+}
+.dark .text-slate-500 {
+  color: #cbd5e1;
+}
+.dark .text-slate-600 {
+  color: #e2e8f0;
+}
+.dark .text-slate-700 {
+  color: #f1f5f9;
+}

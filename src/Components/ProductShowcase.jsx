@@ -164,8 +164,8 @@ const ProductShowcase = () => {
             <aside className="lg:col-span-3 border-b lg:border-b-0 lg:border-r border-slate-200 bg-slate-50/50 p-5 flex flex-col justify-between gap-6">
               <div>
                 <div className="flex items-center gap-2.5 px-2 mb-6">
-                  <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white font-bold text-sm shadow-sm">
-                    T
+                  <div className="w-8 h-8   flex items-center justify-center text-white font-bold text-sm">
+                   <img src="/logo.png" alt="logo" />
                   </div>
                   <div>
                     <p className="text-sm font-bold text-slate-900 leading-none">
@@ -266,7 +266,7 @@ const ProductShowcase = () => {
                     </div>
                   </div>
 
-                  {viewMode === 'list' ? (
+                  {viewMode === 'grid' ? (
                     <div className="border border-slate-200 rounded-xl overflow-hidden">
                       <div className="grid grid-cols-12 px-4 py-2.5 bg-slate-50 border-b border-slate-200 text-xs font-semibold text-slate-500">
                         <div className="col-span-6">Name</div>
