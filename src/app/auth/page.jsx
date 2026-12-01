@@ -102,7 +102,7 @@ export default function AuthPage() {
     try {
       const { error: authError } = await authClient.signIn.social({
         provider: 'google',
-        callbackURL: '/',
+        callbackURL: '/dashboard',
       });
       if (authError) setError(authError.message || 'Google sign-in failed');
     } catch (err) {
@@ -170,12 +170,12 @@ export default function AuthPage() {
       const { error: authError } = await authClient.signIn.email({
         email: signInEmail,
         password: signInPassword,
-        callbackURL: '/',
+        callbackURL: '/dashboard',
       });
       if (authError) {
         setError(authError.message || 'Invalid email or password');
       } else {
-        router.push('/');
+        router.push('/dashboard');
       }
     } catch (err) {
       setError(err?.message || 'Sign in failed');
@@ -231,7 +231,7 @@ export default function AuthPage() {
       if (verifyError) {
         setError(verifyError.message || 'Invalid verification code');
       } else {
-        router.push('/');
+        router.push('/dashboard');
       }
     } catch (err) {
       setError(err?.message || 'Verification failed');
